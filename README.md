@@ -35,7 +35,62 @@ Evaluates the computed weighted average and returns the corresponding letter gra
 Formats and prints the official grade report, including student details, individual assessment scores, weighted average, letter grade, pass/fail status, and remarks.
 
 ## Sample Input and Output
-<img width="564" height="910" alt="image" src="https://github.com/user-attachments/assets/e99b0ec2-ea8d-478b-8a96-b54d006de1db" />
+
+```
+Enter Student Name: Juan Dela Cruz
+Enter Student ID: 20261234
+
+====================================
+        GRADING SYSTEM MENU         
+====================================
+1. Enter / Update Grades
+2. View Official Grade Report
+3. Exit
+Choose an option (1-3): 1
+
+--- Enter Grades (0 - 100) ---
+Quiz Grade (20%): 90
+Assignment Grade (20%): 88
+Midterm Grade (30%): 94
+Final Exam Grade (30%): 92
+
+Grades saved and calculated! Select option 2 to view the report.
+
+====================================
+        GRADING SYSTEM MENU         
+====================================
+1. Enter / Update Grades
+2. View Official Grade Report
+3. Exit
+Choose an option (1-3): 2
+
+====================================
+          OFFICIAL REPORT           
+====================================
+Student Name : Juan Dela Cruz
+Student ID   : 20261234
+------------------------------------
+Quiz (20%)   : 90
+Assign (20%) : 88
+Midterm (30%): 94
+Finals (30%) : 92
+------------------------------------
+Weighted Avg : 91.4%
+Letter Grade : A
+Status       : PASSED
+Remarks      : EXCELLENT! Dean's Lister material
+====================================
+
+====================================
+        GRADING SYSTEM MENU         
+====================================
+1. Enter / Update Grades
+2. View Official Grade Report
+3. Exit
+Choose an option (1-3): 3
+
+Exiting grading system. Goodbye!
+```
 
 ## Developer Information
 - Full Name: Floresca, Lana Leyn R.
